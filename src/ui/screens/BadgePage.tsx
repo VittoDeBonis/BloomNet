@@ -14,9 +14,9 @@ export default function BadgePage() {
         { id: 5, title: "Masterclass 5", description: "Completa la masterclass di C#", icon: "star-outline", unlocked: false, code: "1415" },
         // tornei aggiunti
         { id: 6, title: "League of Legends Tournament", description: "Partecipa a un torneo di League of Legends", icon: "podium-outline", unlocked: false, code: "1617" },
-        { id: 7, title: "League of Legends Champion", description: "Partecipa a torneo di Zelda", icon: "shield-checkmark-outline", unlocked: false, code: "1819" },
+        { id: 7, title: "Zelda Tournament", description: "Partecipa a torneo di Zelda", icon: "shield-checkmark-outline", unlocked: false, code: "1819" },
         { id: 8, title: "Retro Gaming Participant", description: "Partecipa a un torneo di Retro Gaming", icon: "game-controller-outline", unlocked: false, code: "2021" },
-        { id: 9, title: "Retro Gaming Champion", description: "Partecipa a un torneo di Valorant", icon: "medal-outline", unlocked: false, code: "2223" },
+        { id: 9, title: "Valorant Tournament", description: "Partecipa a un torneo di Valorant", icon: "medal-outline", unlocked: false, code: "2223" },
     ]);
     const [inputCode, setInputCode] = useState("");
 
